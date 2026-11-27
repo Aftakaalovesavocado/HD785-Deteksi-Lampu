@@ -10,6 +10,12 @@ Prototipe ini membantu pemeriksa mencatat lampu mana yang **teramati menyala**, 
 
 **Batas penggunaan:** hasilnya adalah catatan visual, bukan diagnosis kerusakan rangkaian listrik atau keputusan kelaikan unit. Tidak ada klaim akurasi lapangan dalam portofolio ini.
 
+## Rilis internal: paket IT v1 dan panduan R2
+
+Paket v1 menyediakan menu untuk memeriksa integritas berkas, menyiapkan laptop Windows, menjalankan dashboard, dan mengukur kinerja server. Panduan R2 memisahkan pilihan CPU atau GPU dari pilihan kamera laptop atau HP. Pada jalur HP, laptop tetap menjalankan inferensi; HP berfungsi sebagai kamera dan antarmuka lewat browser.
+
+**Yang sudah diuji:** catatan verifikasi internal menunjukkan bahwa perubahan pada satu berkas terdaftar ditolak oleh pemeriksa integritas. Pada jalur CPU, dashboard memproses video contoh dan mengekspor diagnostik. Jalur HP diuji dengan kamera virtual, termasuk pemeriksaan bahwa sesi tanpa izin ditolak. Hasil tersebut tidak membuktikan performa GPU, kestabilan Wi-Fi lapangan, ataupun akurasi deteksi pada unit fisik.
+
 ## Cakupan publikasi
 
 Repositori ini mendokumentasikan proyek, bukan paket instalasi. Kode aplikasi, bobot model, dataset, foto dan video lapangan, konfigurasi jaringan, serta dokumen internal tidak disertakan.
